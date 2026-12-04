@@ -4,12 +4,12 @@
 
 Aplikasi ini merupakan prototipe sistem pakar berbasis web untuk membantu mengidentifikasi kemungkinan penyebab gangguan jaringan Wi-Fi dan koneksi internet berdasarkan gejala yang dipilih pengguna.
 
-- **Nama aplikasi:** Sistem Pakar Diagnosis Masalah Jaringan Wi-Fi & Koneksi Internet
-- **Domain:** Troubleshooting jaringan Wi-Fi dan internet
-- **Metode:** Forward Chaining dan Certainty Factor (CF)
-- **Pembuat:** [Isi nama lengkap]
-- **NIM:** [Isi NIM]
-- **Program Studi/Kelas:** [Isi program studi dan kelas]
+- Nama aplikasi: Sistem Pakar Diagnosis Masalah Jaringan Wi-Fi & Koneksi Internet
+- Domain Troubleshooting jaringan Wi-Fi dan internet
+- Metode: Forward Chaining dan Certainty Factor (CF)
+- Pembuat: JHON PAULUS DAMANIK
+- NIM: 241011400496
+- Program Studi/Kelas: TEKNIK INFORMATIKA
 
 > Aplikasi ini dibuat untuk keperluan akademik. Hasilnya berupa indikasi awal berdasarkan aturan yang tersedia, bukan pemantauan jaringan secara real-time atau pengganti pemeriksaan teknisi.
 

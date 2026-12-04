@@ -1,0 +1,74 @@
+[
+  {
+    "id": "TC01",
+    "description": "Gangguan ISP/fisik",
+    "input": {
+      "G04": 1.0,
+      "G05": 0.8
+    },
+    "expected": "K01"
+  },
+  {
+    "id": "TC02",
+    "description": "DNS bermasalah",
+    "input": {
+      "G03": 0.8,
+      "G08": 1.0
+    },
+    "expected": "K02"
+  },
+  {
+    "id": "TC03",
+    "description": "Sinyal lemah",
+    "input": {
+      "G02": 0.8,
+      "G09": 0.6
+    },
+    "expected": "K03"
+  },
+  {
+    "id": "TC04",
+    "description": "Router panas",
+    "input": {
+      "G05": 0.8,
+      "G11": 1.0
+    },
+    "expected": "K04"
+  },
+  {
+    "id": "TC05",
+    "description": "Bandwidth padat",
+    "input": {
+      "G05": 0.8,
+      "G10": 0.8
+    },
+    "expected": "K05"
+  },
+  {
+    "id": "TC06",
+    "description": "Masalah satu perangkat",
+    "input": {
+      "G03": 0.8,
+      "G06": 1.0
+    },
+    "expected": "K06"
+  },
+  {
+    "id": "TC07",
+    "description": "Gejala tidak membentuk aturan lengkap",
+    "input": {
+      "G01": 0.8
+    },
+    "expected": null
+  },
+  {
+    "id": "TC08",
+    "description": "Dua aturan menuju diagnosis K02, hasil digabung",
+    "input": {
+      "G03": 0.8,
+      "G08": 0.8,
+      "G07": 0.6
+    },
+    "expected": "K02"
+  }
+]
